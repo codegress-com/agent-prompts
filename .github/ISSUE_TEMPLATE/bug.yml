@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a problem with a catalog prompt
+body:
+  - type: input
+    id: prompt
+    attributes:
+      label: Prompt
+      description: Link the catalog entry. Include the commit and assistant or model if known.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Include the smallest synthetic input that shows the problem. Use the security policy for sensitive reports.
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+name: Question
+description: Ask for help using a catalog prompt
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: Link the prompt and explain what you tried and where you got stuck. Use synthetic data.
+    validations:
+      required: true

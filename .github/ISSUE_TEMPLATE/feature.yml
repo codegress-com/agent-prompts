@@ -1,0 +1,10 @@
+name: Prompt proposal
+description: Suggest a prompt or an improvement to an existing one
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What task should the prompt help with?
+      description: Describe required inputs, expected output, tools, and the source of any adapted material.
+    validations:
+      required: true

@@ -1,4 +1,4 @@
-<!-- Maintainers use this template. For product feedback, open a GitHub issue. -->
+<!-- Repository changes are made by @vhrcgcom only. Use GitHub Issues for questions, problems, and suggestions. -->
 
 ## Change
 

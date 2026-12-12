@@ -14,6 +14,6 @@ A Codegress catalog of reusable prompts for AI assistants and coding agents. Eac
 2. Copy the text block under **Prompt** into your AI assistant and replace the placeholders with your inputs.
 3. Use the example to check the shape of the result. Review factual claims before sharing the output.
 
-See the [prompt template](templates/prompt.md) and [contribution guide](CONTRIBUTING.md) to propose an entry. Report security concerns using the [security policy](SECURITY.md).
+[Ask a question, report a problem, or suggest a prompt](CONTRIBUTING.md). Report security concerns using the [security policy](SECURITY.md).
 
 The prompts and supporting files are available under the [MIT License](LICENSE).
